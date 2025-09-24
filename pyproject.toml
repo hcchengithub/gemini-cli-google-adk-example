@@ -1,0 +1,14 @@
+[project]
+name = "gemini-cli-google-adk-example"
+version = "0.1.0"
+description = "A Google ADK agent for basic arithmetic operations."
+authors = [
+    { name = "Gemini", email = "gemini@google.com" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "google-adk",
+    "python-dotenv",
+]
+
